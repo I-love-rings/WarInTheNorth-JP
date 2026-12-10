@@ -1,0 +1,10 @@
+# 作業ファイル（ゲームのデータ・控え・英語原文・元の訳を含むので公開しない）
+work/
+変更箇所リスト.md
+変更箇所リスト.tsv
+README.txt
+# ビルド成果物
+dist/
+installer/*.exe
+__pycache__/
+*.pyc

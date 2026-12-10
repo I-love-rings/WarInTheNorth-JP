@@ -1,0 +1,5 @@
+# bat は CRLF のまま（cmd.exe で UTF-8 の行が崩れないように）
+*.bat -text
+# 配布用テキストと編集データは改行を変換しない
+docs/README_dist.txt -text
+installer/edits.tsv -text
